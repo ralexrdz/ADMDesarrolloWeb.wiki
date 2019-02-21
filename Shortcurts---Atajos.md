@@ -4,7 +4,7 @@
 
 - Alt + Tab (x2, x3..)
   - Cambio de ventana a la última visitada etc...
--Ctrl + Tab   (Ideal para VisualCode y GoogleChrome)
+- Ctrl + Tab   (Ideal para VisualCode y GoogleChrome)
   - Cambio de pestaña la última visitada etc...
 - Alt + [número del 1 al 9]
   - Cambia la pestaña ##
