@@ -18,7 +18,14 @@
   - Retroceder en el historial de páginas
 - Alt + Flecha Derecha
   - Avanzar en el historial de páginas
-- 
+- Ctrl + W
+  - Cierro pestaña actual
+- Ctrl + T
+  - Abro nueva pestaña / automáticamente estoy en el campo de texto del url
+- Ctrl + Shift + T (x2, x3, ...)
+  - Revivo de entre las pestañas cerradas, la última que cerré 
+- Ctrl + Shift + I
+  - Abro Inspector / Web Dev tools del Browser
 
 ## Editor de Texto
 
