@@ -49,7 +49,9 @@
 Ctrl + Shift + [ Flecha Derecha / Flecha Izquierda ]
   - Selección de Palabra completa
 
+
 ### Visual Studio / Atom
+
 
 - Ctrl + D ()
   - Selecciona toda la palabra que toca mi marcador
@@ -59,3 +61,5 @@ Ctrl + Shift + [ Flecha Derecha / Flecha Izquierda ]
   - Nuevo Archivo
 - Ctrl + Shift + 7 (slash)
   - Comenta linea(s) donde tenga cursor o seleccionado
+- Ctrl + Barra/Space 
+  - Vuelve a ofrecer opciones de autocomplete
