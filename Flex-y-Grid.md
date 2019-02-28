@@ -3,6 +3,7 @@
 ## ¿Cuando usar cual?
 
 [Flex guide https://flexbox.help](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 [Flex Demo https://flexbox.help](https://flexbox.help/)
 
 - Usamos flex para que elementos en una columna o un renglon ocupen espacios proporcionales
