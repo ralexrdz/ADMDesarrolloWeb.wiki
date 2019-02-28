@@ -2,7 +2,7 @@
 
 ## ¿Cuando usar cual?
 
-[Flex guide https://flexbox.help](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+[Flex guide ](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 [Flex Demo https://flexbox.help](https://flexbox.help/)
 
