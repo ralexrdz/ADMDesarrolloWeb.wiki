@@ -12,4 +12,5 @@ la imagen queda detrás de la caja contenedora, y puede ser más grande y ajusta
 ### Ejemplos
 
 [codepen contain vs cover](https://codepen.io/ErwanHesry/pen/JcvCw)
+
 [codepen object-fit: default, contain, cover y background-image](https://codepen.io/danield770/pen/XYjZvN)
