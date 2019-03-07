@@ -1,0 +1,14 @@
+# IMAGEN
+
+## CONTAIN
+
+ajusta la imagen al tamaño de la caja
+
+
+## COVER 
+
+la imagen queda detrás de la caja contenedora, y puede ser más grande y ajustar su posición
+
+### Ejemplos
+
+[codepen contain vs cover](https://codepen.io/ErwanHesry/pen/JcvCw)
